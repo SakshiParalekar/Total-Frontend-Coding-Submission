@@ -1,13 +1,13 @@
-📄 README.md (Final – TOTLE Submission)
+README.md (Final – TOTLE Submission)
 # TOTLE Frontend Developer Intern – Coding Submission
 
-## 📌 Project Overview
+## Project Overview
 This project contains the **Topic Search Component** built as part of the TOTLE Frontend Intern selection process.  
 The component allows users to search and filter academic topics using a clean and simple UI.
 
 ---
 
-## 🧩 Features Implemented
+## Features Implemented
 1. Displays a list of sample topics (name + category)
 2. Real-time search filtering (case-insensitive)
 3. Shows “No topics found” when there is no match
@@ -16,7 +16,7 @@ The component allows users to search and filter academic topics using a clean an
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 
 src/
@@ -31,7 +31,7 @@ package.json
 
 ---
 
-## ▶️ How to Run the Project (Step-by-Step)
+## How to Run the Project (Step-by-Step)
 1. Install dependencies:
 
 
@@ -52,7 +52,7 @@ http://localhost:3000
 
 ---
 
-## 📝 Workflow (What I Did Step-by-Step)
+## Workflow
 1. Created a new React app using Create React App  
 2. Added a `components` folder  
 3. Created `TopicSearch.js` to implement:
@@ -66,19 +66,19 @@ http://localhost:3000
 
 ---
 
-## 🎥 Video Explanation (2 Minutes)
+## Video Explanation (2 Minutes)
 **Video Link:**  
-👉 *Add your Google Drive / YouTube link here*
+https://drive.google.com/file/d/1lZ-YJ0Pi9YQ9HDbZiuC4-uJiE0oYQI5o/view?usp=sharing
 
 ---
 
-## 🌐 GitHub Repository
+## GitHub Repository
 **GitHub Repo Link:**  
-👉 *Add your GitHub repo link here*
+https://github.com/SakshiParalekar/Total-Frontend-Coding-Submission/
 
 ---
 
-## ✔️ Submission Includes
+## Submission Includes
 - Full source code  
 - Standard folder structure  
 - README file  
